@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-unloadmodels"
+description = "Passthrough nodes that free models ComfyUI's memory manager will not free, so large models fit on small cards."
+version = "1.0.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/neezoy/ComfyUI-UnloadModels"
+
+[tool.comfy]
+PublisherId = "airo"
+DisplayName = "Unload Models"
+Repository = "https://github.com/neezoy/ComfyUI-UnloadModels"
