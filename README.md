@@ -12,7 +12,8 @@ them the machine froze on the first render. After them it renders, and each step
 | with `Unload CPU Models` | **11.00** |
 
 Measured on a Radeon RX 9070 XT (16 GB, gfx1201), ROCm 7.1, ComfyUI 0.33.0,
-MiniMax H3 ref2va at 1x megapixels, same seed and resolution both runs.
+MiniMax H3 ref2va at 0.4 megapixels (608x352), 5 s, 20 steps, res_multistep.
+Same seed and resolution in both runs.
 
 ## The problem
 
